@@ -1,0 +1,2 @@
+Aggregating statistics grouped by category:
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/06_calculate_statistics.html#aggregating-statistics-grouped-by-category

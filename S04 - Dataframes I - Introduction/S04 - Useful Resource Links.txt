@@ -1,0 +1,14 @@
+What kind of Data does pandas handle:
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/01_table_oriented.html#what-kind-of-data-does-pandas-handle
+
+How do I read and write tabular data:
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/02_read_write.html
+
+How do I select a subset of a DataFrame:
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/03_subset_data.html
+
+How to create new columns derived from existing columns:
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/05_add_columns.html#how-to-create-new-columns-derived-from-existing-columns
+
+
+

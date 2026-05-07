@@ -1,0 +1,2 @@
+How to manipulate textual data:
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/10_text_data.html#how-to-manipulate-textual-data

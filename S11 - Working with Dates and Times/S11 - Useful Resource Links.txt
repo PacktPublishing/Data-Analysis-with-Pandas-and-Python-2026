@@ -1,0 +1,2 @@
+Using pandas Datetime properties:
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/09_timeseries.html#using-pandas-datetime-properties

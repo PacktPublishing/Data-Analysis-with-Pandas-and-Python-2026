@@ -1,0 +1,3 @@
+How do I filter specific rows from a DataFrame?
+https://pandas.pydata.org/docs/dev/getting_started/intro_tutorials/03_subset_data.html#how-do-i-filter-specific-rows-from-a-dataframe
+
